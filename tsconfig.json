@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "strict": true, "module": "nodenext", "target": "es2023", "outDir": "dist", "rootDir": "src" },
+  "include": ["src"]
+}
