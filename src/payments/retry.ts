@@ -2,8 +2,8 @@ import { charge, type ChargeResult } from './gateway';
 import { holdSubscription } from '../subscriptions/service';
 import { sendPaymentHeld } from '../notifications/sms';
 
-/** 다시 시도할 간격(분). */
-export const RETRY_DELAYS_MIN = [1, 5, 15];
+/** 다시 시도할 간격(분). 마지막 값은 11월 결제 지연 뒤에 늘렸다. */
+export const RETRY_DELAYS_MIN = [1, 5, 30];
 
 const RETRYABLE = new Set(['E500', 'E504']);
 
